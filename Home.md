@@ -17,3 +17,8 @@
 ### 설계
 - [강제성, 단일화 그리고 날짜 헬퍼 개발](https://chodragon9.github.io/blog/date-helper-development/)
 - [함수형 프로그래밍 정리2](https://chodragon9.github.io/blog/functional2/)
+
+### 디자인 패턴
+- [GoF 디자인 패턴 | 구조패턴](https://chodragon9.github.io/blog/design-pattern-structural/)
+- [GoF 디자인 패턴 | 생성패턴](https://chodragon9.github.io/blog/design-pattern-creational/)
+- [GoF 디자인 패턴 | 행동패턴](https://chodragon9.github.io/blog/design-pattern-behavioral/)
