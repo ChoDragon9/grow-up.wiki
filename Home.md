@@ -16,5 +16,4 @@
 
 ### 설계
 - [강제성, 단일화 그리고 날짜 헬퍼 개발](https://chodragon9.github.io/blog/date-helper-development/)
-
-### 코드 퀄리티
+- [함수형 프로그래밍 정리2](https://chodragon9.github.io/blog/functional2/)
