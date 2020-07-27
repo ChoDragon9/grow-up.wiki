@@ -22,6 +22,7 @@
   - [사내 신규 서비스 경험기](https://chodragon9.github.io/blog/2019-new-service-building/)
   - [추가] 함수형 프로그래밍 도입 경험기?
 - 카포비
+  - [추가] [Common API 설계 및 개발](Common-API-설계-및-개발)
   - [추가] Composition API 적용기
   - [추가] Composition API에서 Vuex 적용기
   - [추가] CSS 운영 이슈 및 스토어 도입
