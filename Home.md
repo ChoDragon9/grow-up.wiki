@@ -13,7 +13,6 @@
 ### 프로젝트 경험 정리
 #### 카포비
 - [추가] [Common API 설계 및 개발](Common-API-설계-및-개발)
-- [추가] Composition API 적용기
 - [추가] Composition API에서 Vuex 적용기
 - [추가] [CSS 운영 이슈 및 스토어 도입](CSS-운영-이슈-및-스토어-도입)
 
