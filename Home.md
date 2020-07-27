@@ -10,10 +10,6 @@
 
 > 그래서 학습하고 정리했던 내용을 위주로 세미나 주제를 도출한다.
 
-### 코드 작성
-- [분기를 작성하는 방법 n가지](https://chodragon9.github.io/blog/branch-n-case/)
-- [추상화 정리](https://chodragon9.github.io/blog/abstract/)
-
 ### 프로젝트 경험 정리
 - 오픈빌더
   - [레거시 코드에서 이해하기 쉬운코드로 리팩토링](https://chodragon9.github.io/blog/legacy-code-to-easy-code/)
@@ -26,6 +22,10 @@
   - [추가] Composition API 적용기
   - [추가] Composition API에서 Vuex 적용기
   - [추가] [CSS 운영 이슈 및 스토어 도입](CSS-운영-이슈-및-스토어-도입)
+
+### 코드 작성
+- [분기를 작성하는 방법 n가지](https://chodragon9.github.io/blog/branch-n-case/)
+- [추상화 정리](https://chodragon9.github.io/blog/abstract/)
 
 ### 설계
 - [함수형 프로그래밍 정리2](https://chodragon9.github.io/blog/functional2/)
