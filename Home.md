@@ -11,17 +11,19 @@
 > 그래서 학습하고 정리했던 내용을 위주로 세미나 주제를 도출한다.
 
 ### 프로젝트 경험 정리
-- 오픈빌더
-  - [레거시 코드에서 이해하기 쉬운코드로 리팩토링](https://chodragon9.github.io/blog/legacy-code-to-easy-code/)
-  - [강제성, 단일화 그리고 날짜 헬퍼 개발](https://chodragon9.github.io/blog/date-helper-development/)
-- 토로스
-  - [사내 신규 서비스 경험기](https://chodragon9.github.io/blog/2019-new-service-building/)
-  - [추가] 함수형 프로그래밍 도입 경험기?
-- 카포비
-  - [추가] [Common API 설계 및 개발](Common-API-설계-및-개발)
-  - [추가] Composition API 적용기
-  - [추가] Composition API에서 Vuex 적용기
-  - [추가] [CSS 운영 이슈 및 스토어 도입](CSS-운영-이슈-및-스토어-도입)
+#### 카포비
+- [추가] [Common API 설계 및 개발](Common-API-설계-및-개발)
+- [추가] Composition API 적용기
+- [추가] Composition API에서 Vuex 적용기
+- [추가] [CSS 운영 이슈 및 스토어 도입](CSS-운영-이슈-및-스토어-도입)
+
+#### 토로스
+- [사내 신규 서비스 경험기](https://chodragon9.github.io/blog/2019-new-service-building/)
+- [추가] 함수형 프로그래밍 도입 경험기?
+
+#### 오픈빌더
+- [레거시 코드에서 이해하기 쉬운코드로 리팩토링](https://chodragon9.github.io/blog/legacy-code-to-easy-code/)
+- [강제성, 단일화 그리고 날짜 헬퍼 개발](https://chodragon9.github.io/blog/date-helper-development/)
 
 ### 코드 작성
 - [분기를 작성하는 방법 n가지](https://chodragon9.github.io/blog/branch-n-case/)
