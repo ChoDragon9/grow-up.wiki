@@ -20,6 +20,9 @@
   - [강제성, 단일화 그리고 날짜 헬퍼 개발](https://chodragon9.github.io/blog/date-helper-development/)
 - 토로스
   - [사내 신규 서비스 경험기](https://chodragon9.github.io/blog/2019-new-service-building/)
+  - [추가] 함수형 프로그래밍 도입 경험기?
+- 카포비
+  - [추가] CSS 운영 이슈 및 스토어 도입
 
 ### 설계
 - [함수형 프로그래밍 정리2](https://chodragon9.github.io/blog/functional2/)
