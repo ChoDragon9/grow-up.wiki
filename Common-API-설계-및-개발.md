@@ -56,3 +56,5 @@ export const actions = {
   }
 }
 ```
+
+## 변경 사항 대응
