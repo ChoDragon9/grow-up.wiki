@@ -9,3 +9,7 @@
 > 세미나를 위한 학습은 지식 수준이 얕을 뿐만 아니라 질의가 정상적으로 이뤄지지 않을 것으로 판단된다.
 
 > 그래서 학습하고 정리했던 내용을 위주로 세미나 주제를 도출한다.
+
+### 코드 작성
+- [분기를 작성하는 방법 n가지](https://chodragon9.github.io/blog/branch-n-case/)
+- [추상화 정리](https://chodragon9.github.io/blog/abstract/)
