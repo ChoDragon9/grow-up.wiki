@@ -13,3 +13,8 @@
 ### 코드 작성
 - [분기를 작성하는 방법 n가지](https://chodragon9.github.io/blog/branch-n-case/)
 - [추상화 정리](https://chodragon9.github.io/blog/abstract/)
+
+### 설계
+- [강제성, 단일화 그리고 날짜 헬퍼 개발](https://chodragon9.github.io/blog/date-helper-development/)
+
+### 코드 퀄리티
