@@ -8,6 +8,7 @@
 - 컨텐츠 작성 방법
   - 스토리로 풀기(출처: [생각정리 스피츠](http://www.yes24.com/Product/Goods/57655098))와 홀-파트-홀 전달법(출처: [물 흐르듯 대화하는 기술](http://www.yes24.com/Product/Goods/58602377))을 근거로 내용 작성.
 - 컨텐츠 장표 작성
+  - [revealjs-boilerplate](https://github.com/ChoDragon9/revealjs-boilerplate) 기반으로 제작
 
 ## 세미나 주제 정리
 > 학습 했던 내용을 전달하는 게 자연스럽게 전달 가능할 것으로 판단된다. 
