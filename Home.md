@@ -10,6 +10,9 @@
 
 > 그래서 학습하고 정리했던 내용을 위주로 세미나 주제를 도출한다.
 
+### 휴먼 스킬
+- [일하는 방법을 제대로 배운 건 처음입니다](https://github.com/ChoDragon9/human-skill/wiki/%EC%9D%BC%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95%EC%9D%84-%EC%A0%9C%EB%8C%80%EB%A1%9C-%EB%B0%B0%EC%9A%B4-%EA%B1%B4-%EC%B2%98%EC%9D%8C%EC%9E%85%EB%8B%88%EB%8B%A4)
+
 ### 프로젝트 경험 정리
 - 운영 시, 해결했던 내용
   - [추가] [CSS 운영 이슈 및 스토어 도입](CSS-운영-이슈-및-스토어-도입)
