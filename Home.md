@@ -11,6 +11,8 @@
   - 무엇을/왜/어떻게/추가 설명 형식으로 납득시킬 수 있는 내용을 전달
 - 컨텐츠 장표 작성
   - [revealjs-boilerplate](https://github.com/ChoDragon9/revealjs-boilerplate) 기반으로 제작
+- 장표는 간단하게 스토리를 풀어서 설명한다
+  - https://m.youtube.com/watch?t=6s&v=4E1BHTvhB7Y
 
 ## 세미나 주제 정리
 > 학습 했던 내용을 전달하는 게 자연스럽게 전달 가능할 것으로 판단된다. 
