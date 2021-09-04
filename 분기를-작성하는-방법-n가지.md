@@ -22,8 +22,7 @@
 
 우선 첫 번째로 문으로 분기 작성입니다.
 
-문으로 분기를 작성하는 방법은 크게 두 가지를 사용하고 있습니다.
-switch 문, if else 문입니다.
+문으로 분기를 작성하는 방법은 swtich문 그리고 if else 문으로 크게 두 가지를 사용하고 있습니다.
 
 switch 문을 사용하는 경우는 같은 값을 다수 케이스로 분기하고 싶을 때, 그리고 판단을 연쇄적으로 하고 싶을 때 사용합니다.
 
@@ -43,4 +42,23 @@ const foo = num => {
 foo(0) // A
 foo(1) // BB
 foo(2) // CCC
+```
+
+다음으로 판단을 연쇄적으로 하고 싶을 때 코드 예시입니다.
+이 형태는 조건식이 참이 되지 않을 때 연쇄적으로 다른 조건식으로 넘어갑니다.
+이 형태는 장점은 조건식과 반환문이 동일 선상으로 코드를 기술있는 것입니다.
+
+```js
+switch (true) {
+  case isObject(char):
+    return '{}'
+  case isArray(char):
+    return '[]'
+  case isBoolean(char):
+    return 'boolean'
+  case isNull(char):
+    return 'null'
+  default:
+    return ''
+}
 ```
