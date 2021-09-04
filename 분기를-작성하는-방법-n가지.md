@@ -22,7 +22,7 @@
 
 우선 첫 번째로 문으로 분기 작성입니다.
 
-문으로 분기를 작성하는 방법은 swtich문 그리고 if else 문으로 크게 두 가지를 사용하고 있습니다.
+문으로 분기를 작성하는 방법은 swtich문 그리고 if 문으로 크게 두 가지를 사용하고 있습니다.
 
 switch 문을 사용하는 경우는 같은 값을 다수 케이스로 분기하고 싶을 때, 그리고 판단을 연쇄적으로 하고 싶을 때 사용합니다.
 
@@ -60,5 +60,33 @@ switch (true) {
     return 'null'
   default:
     return ''
+}
+```
+
+if 문은 옵셔널하게 처리하는 경우에 자주 사용됩니다. if 문을 여러개 사용할 경우 else if를 사용하기도 하지만 제 주관적인 판단으로는 else if를 사용하는 것 보다, if 문이 좀 더 가독성을 높일 수 있다고 생각합니다.
+
+```js
+// else if
+const foo = num => {
+  if (num === 0) {
+    return 'A'
+  } else if (num === 1) {
+    return 'BB'
+  } else if (num === 2) {
+    return 'CCC'
+  }
+}
+
+// if
+const foo = num => {
+  if (num === 0) {
+    return 'A'
+  }
+  if (num === 1) {
+    return 'BB'
+  }
+  if (num === 2) {
+    return 'CCC'
+  }
 }
 ```
