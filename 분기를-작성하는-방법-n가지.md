@@ -121,3 +121,52 @@ foo(0) // A
 foo(1) // BB
 foo(2) // CCC
 ```
+
+다음으로 삼항연산자는 참과 거짓의 평가를 강제할 때 사용합니다.
+지금까지 소개된 코드들은 특정 분기에 대한 처리는 가능하지만 예상되는 분기 이외 케이스는 강제하지 않고 있습니다.
+
+삼항연산자과 다른 문법들의 차이점은 분기 이외 케이스를 작성하도록 강제하는 것이라고 생각합니다.
+
+방금 설명했던 switch 문, if 문, 리터럴을 분기 이외 케이스를 작성하도록 강제하지 않습니다.
+
+```js
+// switch
+const foo = num => {
+  switch (num) {
+    case 0: return 'A'
+    case 1: return 'BB'
+    case 2: return 'CCC'
+    // default: return 'Z' (강제하지 않음)
+  }
+}
+
+// if
+const foo = num => {
+  if (num === 0) {
+    return 'A'
+  } else if (num === 1) {
+    return 'BB'
+  } else if (num === 2) {
+    return 'CCC'
+  }
+  // return 'Z' (강제하지 않음)
+}
+
+// 리터럴
+const arr = ['A', 'BB', 'CCC']
+const foo = num => arr[num]
+```
+
+하지만 삼항 연산자를 사용하면 예상하지 못한 케이스를 대비할 수 있고, 강제성을 띄기 때문에 실수를 줄일 수 있습니다.
+
+```js
+const foo = num => {
+  return num === 0 ?
+    'A':
+    num === 1 ?
+      'BB':
+      num === 2 ?
+        'CCC':
+        'Z'
+}
+```
