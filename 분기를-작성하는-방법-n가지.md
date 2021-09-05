@@ -144,9 +144,13 @@ const foo = num => {
 }
 
 // 리터럴
-const arr = ['A', 'BB', 'CCC']
+const EXAMPLE = {
+  0: 'A',
+  1: 'BB',
+  2: 'CCC'
+}
 
-const foo = num => arr[num]
+const foo = num => EXAMPLE[num]
 
 foo(0) // A
 foo(1) // BB
