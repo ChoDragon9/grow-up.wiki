@@ -30,12 +30,14 @@
 우선 switch문을 사용하는 경우는 하나의 조건식을 다수 케이스로 분기하고 싶을 때, 그리고 판단을 연쇄적으로 하고 싶을 때 사용합니다.
 
 ```
+// 하나의 조건식을 다수 케이스로 분기하고 싶을 때
 switch (<조건식>) {
   case <케이스1>: return <value1>
   case <케이스2>: return <value2>
   case <케이스N>: return <valueN>
 }
 
+// 판단을 연쇄적으로 하고 싶을 때
 switch (true) {
   case <판단1>: return <value1>
   case <판단2>: return <value2>
